@@ -1,0 +1,80 @@
+{
+    "categories": [
+        { "id": "perifericos", "name": "Periféricos" },
+        { "id": "almacenamiento", "name": "Almacenamiento" },
+        { "id": "accesorios", "name": "Accesorios" },
+        { "id": "monitores", "name": "Monitores" }
+    ],
+    "products": [
+        {
+            "id": "mouse-inalambrico",
+            "name": "Mouse inalámbrico",
+            "description": "Mouse de diseño compacto para tu espacio de trabajo. Producto de demostración; especificaciones y disponibilidad sujetas al catálogo definitivo de la empresa.",
+            "category_id": "perifericos",
+            "price_cents": 8000,
+            "stock": 12,
+            "published": true,
+            "image": "/assets/mouse.svg"
+        },
+        {
+            "id": "teclado-usb",
+            "name": "Teclado USB",
+            "description": "Teclado para las tareas de cada día. Producto de demostración; los detalles técnicos se completarán con la información autorizada de gestión comercial.",
+            "category_id": "perifericos",
+            "price_cents": 12000,
+            "stock": 8,
+            "published": true,
+            "image": "/assets/keyboard.svg"
+        },
+        {
+            "id": "memoria-usb",
+            "name": "Memoria USB",
+            "description": "Almacenamiento portátil para tus archivos. Producto de demostración sin existencias, incluido para comprobar el comportamiento de la tienda.",
+            "category_id": "almacenamiento",
+            "price_cents": 3500,
+            "stock": 0,
+            "published": true,
+            "image": "/assets/usb.svg"
+        },
+        {
+            "id": "audifonos",
+            "name": "Audífonos de escritorio",
+            "description": "Un complemento para tu espacio de trabajo. Producto e importe ilustrativos para probar el catálogo y el recorrido de pedidos.",
+            "category_id": "accesorios",
+            "price_cents": 22000,
+            "stock": 5,
+            "published": true,
+            "image": "/assets/headphones.svg"
+        },
+        {
+            "id": "ssd",
+            "name": "Unidad de almacenamiento SSD",
+            "description": "Almacenamiento para tu equipo. Producto de demostración; capacidad y compatibilidad se definirán con el catálogo real.",
+            "category_id": "almacenamiento",
+            "price_cents": 24000,
+            "stock": 6,
+            "published": true,
+            "image": "/assets/ssd.svg"
+        },
+        {
+            "id": "monitor",
+            "name": "Monitor de escritorio",
+            "description": "Pantalla para tu espacio de trabajo. Modelo e importe de ejemplo, sin especificaciones comerciales definitivas.",
+            "category_id": "monitores",
+            "price_cents": 69000,
+            "stock": 3,
+            "published": true,
+            "image": "/assets/monitor.svg"
+        },
+        {
+            "id": "producto-interno",
+            "name": "Producto interno",
+            "description": "No debe publicarse.",
+            "category_id": "accesorios",
+            "price_cents": 100,
+            "stock": 1,
+            "published": false,
+            "image": "/assets/product-placeholder.svg"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+@extends('layouts.app')
+@section('title', 'Contacto')
+@section('content')
+<section class="shell section"><div class="page-heading"><span class="eyebrow">ESTAMOS PARA CONVERSAR</span><h1>Tu próximo proyecto<br>comienza con una idea.</h1><p>Escríbenos o llámanos para consultar sobre nuestros servicios y productos.</p></div><div class="contact-grid"><a class="contact-card" href="mailto:{{ $site['contact_email'] }}"><x-icon name="mail" size="32" /><span>Escríbenos</span><h2>{{ $site['contact_email'] }}</h2><p>Abrir correo <span aria-hidden="true">↗</span></p></a><a class="contact-card" href="tel:{{ preg_replace('/[^0-9+]/', '', $site['contact_phone']) }}"><x-icon name="phone" size="32" /><span>Llámanos</span><h2>{{ $site['contact_phone'] }}</h2><p>Consultar por teléfono <span aria-hidden="true">↗</span></p></a><div class="contact-card"><x-icon name="pin" size="32" /><span>Encuéntranos</span><h2>{{ $site['contact_address'] }}</h2><p>Chiclayo · Lambayeque · Perú</p></div></div></section>
+@endsection
